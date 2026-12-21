@@ -15,7 +15,13 @@ module Api
 
       render json: {
         message: "Tasks fetched successfully",
-        tasks: tasks.map {|task| task_json(task)}
+        tasks: tasks.map {|task| task_json(task)},
+        pagination: {
+          current_page: tasks.current_page,
+          total_pages: tasks.total_pages,
+          total_entries: tasks.total_entries,
+          per_page: tasks.per_page
+        }
       }, status: :ok
     end
 
@@ -62,7 +68,7 @@ module Api
           errors: task.errors.full_messages
         }, status: :unprocessable_entity
       end
-    end
+    end 
 
     # DELETE /api/tasks/:id
     # Delete an existing task
@@ -72,6 +78,17 @@ module Api
 
       render json: {
         message: "Task deleted successfully"
+      }, status: :ok
+    end
+
+    # GET /api/task
+    # Display all tasks without pagination
+    def task_dashboard
+      tasks = current_user.admin? ? Task.includes(:user).all : current_user.tasks.includes(:user)
+
+      render json: {
+        message: "Tasks fetched successfully",
+        tasks: tasks.map {|task| task_json(task)},
       }, status: :ok
     end
 

@@ -1,0 +1,26 @@
+require File.expand_path("../lib/image_processing/version", __FILE__)
+
+Gem::Specification.new do |spec|
+  spec.name          = "image_processing"
+  spec.version       = ImageProcessing::VERSION
+
+  spec.required_ruby_version = ">= 3.2"
+
+  spec.summary       = "High-level wrapper for processing images for the web with ImageMagick or libvips."
+  spec.description   = "High-level wrapper for processing images for the web with ImageMagick or libvips."
+  spec.homepage      = "https://github.com/janko/image_processing"
+  spec.authors       = ["Janko Marohnić"]
+  spec.email         = ["janko.marohnic@gmail.com"]
+  spec.license       = "MIT"
+
+  spec.files         = Dir["README.md", "LICENSE.txt", "CHANGELOG.md", "lib/**/*.rb", "*.gemspec"]
+  spec.require_paths = ["lib"]
+
+  spec.metadata = { "changelog_uri" => spec.homepage + "/blob/master/CHANGELOG.md",
+                    "rubygems_mfa_required" => "true" }
+
+  spec.add_development_dependency "rake"
+  spec.add_development_dependency "minitest", "~> 5.8"
+  spec.add_development_dependency "minitest-hooks", ">= 1.4.2"
+  spec.add_development_dependency "minispec-metadata"
+end

@@ -1,0 +1,22 @@
+current directory: /home/ror/Desktop/Task-Manager/Task-Manager-Backend/vendor/bundle/ruby/3.3.0/gems/bcrypt_pbkdf-1.1.2/ext/mri
+/usr/bin/ruby3.3 -I/usr/lib/ruby/vendor_ruby extconf.rb
+creating Makefile
+
+current directory: /home/ror/Desktop/Task-Manager/Task-Manager-Backend/vendor/bundle/ruby/3.3.0/gems/bcrypt_pbkdf-1.1.2/ext/mri
+make DESTDIR\= sitearchdir\=./.gem.20261218-29329-agxl2s sitelibdir\=./.gem.20261218-29329-agxl2s clean
+
+current directory: /home/ror/Desktop/Task-Manager/Task-Manager-Backend/vendor/bundle/ruby/3.3.0/gems/bcrypt_pbkdf-1.1.2/ext/mri
+make DESTDIR\= sitearchdir\=./.gem.20261218-29329-agxl2s sitelibdir\=./.gem.20261218-29329-agxl2s
+compiling bcrypt_pbkdf.c
+compiling bcrypt_pbkdf_ext.c
+compiling blowfish.c
+compiling hash_sha512.c
+compiling explicit_bzero.c
+linking shared-object bcrypt_pbkdf_ext.so
+
+current directory: /home/ror/Desktop/Task-Manager/Task-Manager-Backend/vendor/bundle/ruby/3.3.0/gems/bcrypt_pbkdf-1.1.2/ext/mri
+make DESTDIR\= sitearchdir\=./.gem.20261218-29329-agxl2s sitelibdir\=./.gem.20261218-29329-agxl2s install
+/usr/bin/install -c -m 0755 bcrypt_pbkdf_ext.so ./.gem.20261218-29329-agxl2s
+
+current directory: /home/ror/Desktop/Task-Manager/Task-Manager-Backend/vendor/bundle/ruby/3.3.0/gems/bcrypt_pbkdf-1.1.2/ext/mri
+make DESTDIR\= sitearchdir\=./.gem.20261218-29329-agxl2s sitelibdir\=./.gem.20261218-29329-agxl2s clean
